@@ -13,21 +13,21 @@ const testimonials = [
     name: "Tsering Angchuk",
     location: "Leh, Ladakh",
     role: "Tour Operator",
-    image: "/images/tsering-angchuk.webp"
+    image: "/images/mohammedasif.webp"
   },
   {
     quote: "I required details related to rural development funds. FileMyRTI helped me get official records without delay.",
     name: "Dolma Yangchen",
     location: "Kargil, Ladakh",
     role: "Social Worker",
-    image: "/images/dolma-yangchen.webp"
+    image: "/images/priya.webp"
   },
   {
     quote: "I needed information about hostel facilities. FileMyRTI helped me receive clear answers from the authorities.",
     name: "Sonam Stanzin",
     location: "Leh, Ladakh",
     role: "Student",
-    image: "/images/sonam-stanzin.webp"
+    image: "/images/abdulrashid.webp"
   }
 ];
 
